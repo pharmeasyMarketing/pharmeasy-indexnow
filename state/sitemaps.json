@@ -1,17 +1,17 @@
 {
   "lastRun": {
-    "at": "2026-12-07T21:08:53+00:00",
-    "candidates": 0,
+    "at": "2026-12-08T05:11:23+00:00",
+    "candidates": 35,
     "deferred": 0,
     "mode": "normal",
-    "submitted": 0,
-    "tier": "full"
+    "submitted": 35,
+    "tier": "fast"
   },
   "leaves": {
     "https://pharmeasy.in/blog/author-sitemap.xml": {
       "etag": null,
       "lastModified": null,
-      "lastSeen": "2026-12-07T21:08:53+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-08-21T12:51:30+00:00",
       "status": "ok",
       "urlCount": 42
@@ -19,7 +19,7 @@
     "https://pharmeasy.in/blog/page-sitemap.xml": {
       "etag": null,
       "lastModified": null,
-      "lastSeen": "2026-12-07T21:08:53+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-07-20T06:51:25+00:00",
       "status": "ok",
       "urlCount": 2
@@ -27,7 +27,7 @@
     "https://pharmeasy.in/blog/post-sitemap.xml": {
       "etag": null,
       "lastModified": null,
-      "lastSeen": "2026-12-07T21:08:53+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-09-01T12:39:36+00:00",
       "status": "ok",
       "urlCount": 199
@@ -35,7 +35,7 @@
     "https://pharmeasy.in/blog/post-sitemap2.xml": {
       "etag": null,
       "lastModified": null,
-      "lastSeen": "2026-12-07T21:08:53+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-09-16T05:46:37+00:00",
       "status": "ok",
       "urlCount": 200
@@ -43,7 +43,7 @@
     "https://pharmeasy.in/blog/post-sitemap3.xml": {
       "etag": null,
       "lastModified": null,
-      "lastSeen": "2026-12-07T21:08:53+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-10-22T12:13:34+00:00",
       "status": "ok",
       "urlCount": 199
@@ -51,7 +51,7 @@
     "https://pharmeasy.in/blog/post-sitemap4.xml": {
       "etag": null,
       "lastModified": null,
-      "lastSeen": "2026-12-07T21:08:53+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-10-29T07:48:06+00:00",
       "status": "ok",
       "urlCount": 200
@@ -59,7 +59,7 @@
     "https://pharmeasy.in/blog/post-sitemap5.xml": {
       "etag": null,
       "lastModified": null,
-      "lastSeen": "2026-12-07T21:08:53+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-10-30T12:37:07+00:00",
       "status": "ok",
       "urlCount": 200
@@ -67,15 +67,15 @@
     "https://pharmeasy.in/blog/post-sitemap6.xml": {
       "etag": null,
       "lastModified": null,
-      "lastSeen": "2026-12-07T21:08:53+00:00",
-      "maxLastmod": "2026-11-30T09:48:28+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
+      "maxLastmod": "2026-12-01T06:49:41+00:00",
       "status": "ok",
       "urlCount": 200
     },
     "https://pharmeasy.in/blog/post-sitemap7.xml": {
       "etag": null,
       "lastModified": null,
-      "lastSeen": "2026-12-07T21:08:53+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-12-04T11:59:14+00:00",
       "status": "ok",
       "urlCount": 199
@@ -83,7 +83,7 @@
     "https://pharmeasy.in/blog/post-sitemap8.xml": {
       "etag": null,
       "lastModified": null,
-      "lastSeen": "2026-12-07T21:08:53+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-12-04T12:09:33+00:00",
       "status": "ok",
       "urlCount": 13
@@ -91,7 +91,7 @@
     "https://pharmeasy.in/sitemaps/diagnostic/local-all-package.xml": {
       "etag": "\"a3e97aedb2128c8fc54c19c7cae5b843\"",
       "lastModified": "Fri, 27 Nov 2026 21:03:52 GMT",
-      "lastSeen": "2026-12-07T21:08:53+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-11-27T22:00:16+05:30",
       "status": "ok",
       "urlCount": 102
@@ -99,7 +99,7 @@
     "https://pharmeasy.in/sitemaps/diagnostic/local-all-test.xml": {
       "etag": "\"3495783f5d59c2da31997842f651a8f7\"",
       "lastModified": "Fri, 27 Nov 2026 21:03:02 GMT",
-      "lastSeen": "2026-12-07T21:08:53+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-11-27T23:37:34+05:30",
       "status": "ok",
       "urlCount": 101
@@ -107,7 +107,7 @@
     "https://pharmeasy.in/sitemaps/diagnostic/local-pdp.xml": {
       "etag": "\"bbd09f463c66970f2e25052ba4262cfb\"",
       "lastModified": "Mon, 30 Nov 2026 21:01:47 GMT",
-      "lastSeen": "2026-12-07T21:08:53+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-11-30T16:01:21+05:30",
       "status": "ok",
       "urlCount": 2190
@@ -115,7 +115,7 @@
     "https://pharmeasy.in/sitemaps/diagnostic/non-local-all-package.xml": {
       "etag": "\"73a046b23fc1ec2587acf252933fc441\"",
       "lastModified": "Mon, 29 Jun 2026 21:00:39 GMT",
-      "lastSeen": "2026-12-07T21:08:53+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-06-30T02:30:38+05:30",
       "status": "ok",
       "urlCount": 1
@@ -123,7 +123,7 @@
     "https://pharmeasy.in/sitemaps/diagnostic/non-local-all-test.xml": {
       "etag": "\"11a025f27ed4b7709573b97767238b06\"",
       "lastModified": "Mon, 29 Jun 2026 21:00:37 GMT",
-      "lastSeen": "2026-12-07T21:08:53+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-06-30T02:30:36+05:30",
       "status": "ok",
       "urlCount": 1
@@ -131,7 +131,7 @@
     "https://pharmeasy.in/sitemaps/diagnostic/non-local-pdp.xml": {
       "etag": "\"22a62c4662c8a0c3d0616609fa5b481e\"",
       "lastModified": "Fri, 04 Dec 2026 21:00:08 GMT",
-      "lastSeen": "2026-12-07T21:08:53+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-12-03T17:09:24+05:30",
       "status": "ok",
       "urlCount": 829
@@ -435,7 +435,7 @@
     "https://pharmeasy.in/sitemaps/sitemap-categories.xml": {
       "etag": "\"e87740d8a71d854919f8dde3e16999a8\"",
       "lastModified": "Fri, 04 Dec 2026 18:30:04 GMT",
-      "lastSeen": "2026-12-07T21:08:52+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-12-05T00:00:03+05:30",
       "status": "ok",
       "urlCount": 369
@@ -443,7 +443,7 @@
     "https://pharmeasy.in/sitemaps/sitemap-doctors.xml": {
       "etag": "\"ded26975e26f2946366e6b35b2909e6c\"",
       "lastModified": "Mon, 07 Dec 2026 14:20:48 GMT",
-      "lastSeen": "2026-12-07T21:08:52+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-12-07T19:50:47+05:30",
       "status": "ok",
       "urlCount": 183
@@ -451,7 +451,7 @@
     "https://pharmeasy.in/sitemaps/sitemap-general.xml": {
       "etag": "\"5bfc04f0832841f3a199138e098dd9b5\"",
       "lastModified": "Mon, 18 May 2026 21:00:21 GMT",
-      "lastSeen": "2026-12-07T21:08:52+00:00",
+      "lastSeen": "2026-12-08T05:11:23+00:00",
       "maxLastmod": "2026-05-19T02:30:20+05:30",
       "status": "ok",
       "urlCount": 11
