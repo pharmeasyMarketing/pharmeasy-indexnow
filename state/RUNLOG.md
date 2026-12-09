@@ -1,11 +1,12 @@
 # IndexNow run log
 
-_Last run: 2026-12-09 17:00 UTC — ✅ OK · fast tier · submitted 1, candidates 42._
+_Last run: 2026-12-09 22:54 UTC — ✅ OK · full tier · submitted 39, candidates 54._
 
 Most recent 200 run(s), newest first. Times are UTC. Full machine-readable history: [`runs.jsonl`](runs.jsonl).
 
 | UTC time | Tier | Mode | Status | Cand. | Submitted | Deferred | Warn |
 |----------|------|------|--------|------:|----------:|---------:|-----:|
+| 2026-12-09 22:54 UTC | full | normal | ✅ ok | 54 | 39 | 0 | 0 |
 | 2026-12-09 17:00 UTC | fast | normal | ✅ ok | 42 | 1 | 0 | 0 |
 | 2026-12-09 06:16 UTC | full | normal | ✅ ok | 97 | 70 | 0 | 0 |
 | 2026-12-09 02:45 UTC | fast | normal | ✅ ok | 821 | 793 | 0 | 0 |
@@ -205,4 +206,3 @@ Most recent 200 run(s), newest first. Times are UTC. Full machine-readable histo
 | 2026-10-31 00:52 UTC | fast | normal | ✅ ok | 373 | 178 | 0 | 0 |
 | 2026-10-30 22:43 UTC | full | normal | ✅ ok | 40 | 40 | 0 | 0 |
 | 2026-10-30 20:53 UTC | fast | normal | ✅ ok | 508 | 125 | 0 | 0 |
-| 2026-10-30 16:01 UTC | fast | normal | ✅ ok | 317 | 7 | 0 | 0 |
